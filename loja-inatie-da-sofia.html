@@ -1,0 +1,453 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light" />
+    <meta name="description" content="Encantamentos de Sofia - Inatiê — indicações da Sofia, afiliada da Inatiê Group, com todos os produtos indicados por ela, do Fragmentos de Sofia, em um só lugar." />
+    <link rel="icon" href="data:," />
+    <title>Encantamentos de Sofia - Inatiê</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root{
+        --paper:#fff8f6;
+        --paper-soft:#fff1ee;
+        --pink:#f9d7dc;
+        --pink-mid:#f3b8c2;
+        --pink-deep:#c96f7f;
+        --rose:#a84e5f;
+        --ink:#4a2c33;
+        --ink-soft:#7a5560;
+        --cream:#fffdf8;
+        --line:#eec9cf;
+        --card:#ffffff;
+        --shadow:0 10px 28px rgba(168,78,95,.12), 0 2px 6px rgba(168,78,95,.08);
+      }
+      *{box-sizing:border-box;}
+      html{ -webkit-text-size-adjust:100%; }
+      body{
+        margin:0;
+        color:var(--ink);
+        font-family:"Quicksand", system-ui, -apple-system, "Segoe UI", sans-serif;
+        font-size:16px;
+        line-height:1.55;
+        overflow-x:hidden;
+        /* Poá — bolinhas delicadas sobre o rosa leitoso */
+        background-color:var(--paper);
+        background-image:
+          radial-gradient(circle, rgba(201,111,127,.20) 2.6px, transparent 3.1px),
+          radial-gradient(circle, rgba(243,184,194,.35) 2.6px, transparent 3.1px),
+          linear-gradient(180deg, #fff6f3 0%, #ffeef0 55%, #fff8f4 100%);
+        background-size:56px 56px, 56px 56px, 100% 100%;
+        background-position:0 0, 28px 28px, 0 0;
+      }
+      .wrap{
+        width:100%;
+        max-width:660px;
+        margin:0 auto;
+        padding:28px 18px 44px;
+      }
+
+      /* ---------- Topo ---------- */
+      header.topo{
+        text-align:center;
+        padding:30px 22px 26px;
+        background:var(--cream);
+        border:1px solid var(--line);
+        border-radius:28px 28px 28px 6px;
+        box-shadow:var(--shadow);
+        position:relative;
+      }
+      header.topo::before,
+      header.topo::after{
+        content:"";
+        position:absolute;
+        width:11px;height:11px;
+        border-radius:50%;
+        background:var(--pink-mid);
+        box-shadow:0 0 0 4px #fdf0ec;
+        top:16px;
+      }
+      header.topo::before{left:16px;}
+      header.topo::after{right:16px;}
+      .lacinho{
+        display:flex;justify-content:center;
+        margin-bottom:10px;
+      }
+      .lacinho svg{width:58px;height:auto;display:block;}
+      .marca{
+        font-family:"Cormorant Garamond", Georgia, serif;
+        font-style:italic;
+        font-weight:600;
+        font-size:1.05rem;
+        letter-spacing:.14em;
+        text-transform:uppercase;
+        color:var(--pink-deep);
+        margin:0 0 6px;
+      }
+      h1{
+        font-family:"Cormorant Garamond", Georgia, serif;
+        font-weight:700;
+        font-size:clamp(2.15rem, 9vw, 3rem);
+        line-height:1.08;
+        margin:0 0 8px;
+        color:var(--ink);
+        overflow-wrap:break-word;
+      }
+      h1 .coracao{color:var(--pink-deep); font-size:.72em; vertical-align:.18em;}
+      .assinatura{
+        font-family:"Cormorant Garamond", Georgia, serif;
+        font-style:italic;
+        font-size:1.3rem;
+        font-weight:600;
+        color:var(--rose);
+        margin:0 0 16px;
+      }
+      .divisor{
+        display:flex;align-items:center;gap:10px;
+        max-width:300px;margin:0 auto 16px;
+        color:var(--pink-deep);
+      }
+      .divisor::before,.divisor::after{
+        content:"";flex:1;height:1px;
+        background:linear-gradient(90deg, transparent, var(--pink-mid), transparent);
+      }
+      .divisor span{font-size:.85rem;line-height:1;}
+      .nota{
+        margin:0 auto;
+        max-width:46ch;
+        font-size:1rem;
+        font-weight:500;
+        color:var(--ink-soft);
+      }
+      .nota strong{color:var(--rose); font-weight:700;}
+
+      /* ---------- Atalhos das categorias ---------- */
+      nav.atalhos{
+        margin:22px 0 4px;
+      }
+      nav.atalhos ul{
+        list-style:none;margin:0;padding:0;
+        display:flex;flex-wrap:wrap;gap:9px;justify-content:center;
+      }
+      nav.atalhos a{
+        display:inline-flex;align-items:center;gap:7px;
+        min-height:44px;
+        padding:9px 16px;
+        background:var(--cream);
+        border:1px solid var(--line);
+        border-radius:999px;
+        color:var(--rose);
+        font-weight:700;
+        font-size:.92rem;
+        text-decoration:none;
+        box-shadow:0 3px 10px rgba(168,78,95,.08);
+      }
+      nav.atalhos a:active{background:var(--paper-soft);}
+      nav.atalhos a .ponto{
+        width:7px;height:7px;border-radius:50%;
+        background:var(--pink-mid);flex:none;
+      }
+
+      /* ---------- Secções ---------- */
+      section.grupo{margin-top:34px;}
+      .grupo-cabeca{
+        display:flex;align-items:baseline;gap:12px;
+        margin:0 2px 14px;
+      }
+      .grupo-cabeca h2{
+        font-family:"Cormorant Garamond", Georgia, serif;
+        font-weight:700;
+        font-size:1.65rem;
+        line-height:1.15;
+        margin:0;
+        color:var(--ink);
+      }
+      .grupo-cabeca .contagem{
+        margin-left:auto;flex:none;
+        font-size:.82rem;font-weight:700;
+        color:var(--pink-deep);
+        letter-spacing:.04em;
+      }
+      .grupo-cabeca .flor{color:var(--pink-deep); font-size:1.05rem; flex:none;}
+
+      ul.produtos{
+        list-style:none;margin:0;padding:0;
+        display:grid;gap:12px;
+      }
+      a.produto{
+        display:flex;align-items:center;gap:14px;
+        width:100%;
+        min-height:64px;
+        padding:15px 16px 15px 18px;
+        background:var(--card);
+        border:1px solid var(--line);
+        border-radius:20px 20px 20px 5px;
+        box-shadow:0 4px 14px rgba(168,78,95,.07);
+        text-decoration:none;
+        color:var(--ink);
+        -webkit-tap-highlight-color:rgba(243,184,194,.35);
+      }
+      a.produto:active{background:var(--paper-soft);}
+      a.produto:focus-visible{
+        outline:3px solid var(--pink-deep);
+        outline-offset:2px;
+      }
+      .produto .bolinha{
+        flex:none;
+        width:34px;height:34px;
+        border-radius:50%;
+        background:var(--paper-soft);
+        border:1px dashed var(--pink-mid);
+        display:flex;align-items:center;justify-content:center;
+        color:var(--pink-deep);
+      }
+      .produto .bolinha svg{width:17px;height:17px;display:block;}
+      .produto .nome{
+        flex:1;min-width:0;
+        font-weight:600;
+        font-size:1.02rem;
+        line-height:1.4;
+        overflow-wrap:break-word;
+      }
+      .produto .ir{
+        flex:none;
+        display:flex;flex-direction:column;align-items:center;gap:1px;
+        color:var(--rose);
+        font-size:.72rem;font-weight:700;
+        letter-spacing:.05em;text-transform:uppercase;
+      }
+      .produto .ir svg{width:20px;height:20px;display:block;}
+
+      /* ---------- Rodapé ---------- */
+      footer{
+        margin-top:42px;
+        text-align:center;
+        padding:24px 18px 6px;
+        border-top:1px solid var(--line);
+      }
+      footer .flor{color:var(--pink-deep); font-size:1rem;}
+      footer p{
+        margin:8px auto 0;
+        max-width:48ch;
+        font-size:.95rem;
+        color:var(--ink-soft);
+        font-weight:500;
+      }
+      footer .nome-loja{
+        font-family:"Cormorant Garamond", Georgia, serif;
+        font-style:italic;
+        font-weight:600;
+        font-size:1.2rem;
+        color:var(--rose);
+      }
+
+      @media (min-width:560px){
+        .wrap{padding:40px 24px 56px;}
+        ul.produtos{gap:14px;}
+        a.produto{padding:17px 20px;}
+        .produto .nome{font-size:1.06rem;}
+      }
+      @media (prefers-reduced-motion: no-preference){
+        a.produto, nav.atalhos a{transition:background-color .15s ease, transform .15s ease;}
+        a.produto:hover{transform:translateY(-1px);}
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+
+      <header class="topo">
+        <div class="lacinho" aria-hidden="true">
+          <svg viewBox="0 0 64 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M30 17C20 4 6 2 4 10c-1.8 7.2 8 12 26 7Z" fill="#f9d7dc" stroke="#c96f7f" stroke-width="1.6"/>
+            <path d="M34 17c10-13 24-15 26-7 1.8 7.2-8 12-26 7Z" fill="#f9d7dc" stroke="#c96f7f" stroke-width="1.6"/>
+            <path d="M27 22c-2 4-5 8-9 10M37 22c2 4 5 8 9 10" stroke="#c96f7f" stroke-width="1.6" stroke-linecap="round"/>
+            <circle cx="32" cy="17" r="5" fill="#f3b8c2" stroke="#c96f7f" stroke-width="1.6"/>
+          </svg>
+        </div>
+        <p class="marca">Fragmentos de Sofia</p>
+        <h1>Encantamentos<br />de Sofia <span class="coracao" aria-hidden="true">♥</span><br />- Inatiê</h1>
+        <p class="assinatura">os meus queridinhos da Inatiê, que eu indico como afiliada, todos juntinhos aqui</p>
+        <div class="divisor" aria-hidden="true"><span>✿</span></div>
+        <p class="nota">Sou <strong>afiliada da Inatiê</strong> — não sou a empresa. Toque em um produto e você vai para a <strong>página oficial da Inatiê</strong>, onde vê o <strong>preço</strong> e faz a sua compra pelo meu link de afiliada.</p>
+      </header>
+
+      <nav class="atalhos" aria-label="Categorias da loja">
+        <ul>
+          <li><a href="#body-splash"><span class="ponto" aria-hidden="true"></span>Body Splash</a></li>
+          <li><a href="#cremes"><span class="ponto" aria-hidden="true"></span>Cremes faciais e corporais</a></li>
+          <li><a href="#mascaras-cabelo"><span class="ponto" aria-hidden="true"></span>Máscaras e cabelo</a></li>
+          <li><a href="#maos-pes-unhas"><span class="ponto" aria-hidden="true"></span>Mãos, pés e unhas</a></li>
+        </ul>
+      </nav>
+
+      <main>
+        <!-- Body Splash -->
+        <section class="grupo" id="body-splash" aria-labelledby="titulo-body-splash">
+          <div class="grupo-cabeca">
+            <span class="flor" aria-hidden="true">✿</span>
+            <h2 id="titulo-body-splash">Body Splash</h2>
+            <span class="contagem">5 produtos</span>
+          </div>
+          <ul class="produtos">
+            <li>
+              <a class="produto" href="https://inatiegroup.com/p/6324a15f-cc2d-49ed-b54b-12664791fb73?ref=8431C5D" target="_blank" rel="noopener">
+                <span class="bolinha" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3"/><path d="M9 6h6l1 4v9a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2v-9l1-4Z"/><path d="M8 14h8"/></svg></span>
+                <span class="nome">Body Splash Ameixa Negra 100ml</span>
+                <span class="ir" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg><span>ver</span></span>
+              </a>
+            </li>
+            <li>
+              <a class="produto" href="https://inatiegroup.com/p/3d5037c9-40da-49c1-8f70-8dab5ad12e6a?ref=8431C5D" target="_blank" rel="noopener">
+                <span class="bolinha" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3"/><path d="M9 6h6l1 4v9a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2v-9l1-4Z"/><path d="M8 14h8"/></svg></span>
+                <span class="nome">Body Splash Good Allure 100 ml</span>
+                <span class="ir" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg><span>ver</span></span>
+              </a>
+            </li>
+            <li>
+              <a class="produto" href="https://inatiegroup.com/p/62a12d6c-e22b-4c3c-917f-d217978dd411?ref=8431C5D" target="_blank" rel="noopener">
+                <span class="bolinha" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3"/><path d="M9 6h6l1 4v9a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2v-9l1-4Z"/><path d="M8 14h8"/></svg></span>
+                <span class="nome">Body Splash Lelina 100 ml</span>
+                <span class="ir" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg><span>ver</span></span>
+              </a>
+            </li>
+            <li>
+              <a class="produto" href="https://inatiegroup.com/p/8bcd3b08-30a7-465d-9139-f1b48d7a2112?ref=8431C5D" target="_blank" rel="noopener">
+                <span class="bolinha" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3"/><path d="M9 6h6l1 4v9a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2v-9l1-4Z"/><path d="M8 14h8"/></svg></span>
+                <span class="nome">Body Splash Lyara 100 ml</span>
+                <span class="ir" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg><span>ver</span></span>
+              </a>
+            </li>
+            <li>
+              <a class="produto" href="https://inatiegroup.com/p/facb3743-e09b-4bfe-87e9-d28f3c9d05cf?ref=8431C5D" target="_blank" rel="noopener">
+                <span class="bolinha" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3"/><path d="M9 6h6l1 4v9a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2v-9l1-4Z"/><path d="M8 14h8"/></svg></span>
+                <span class="nome">Body Splash Scandra 100 ml</span>
+                <span class="ir" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg><span>ver</span></span>
+              </a>
+            </li>
+          </ul>
+        </section>
+
+        <!-- Cremes faciais e corporais -->
+        <section class="grupo" id="cremes" aria-labelledby="titulo-cremes">
+          <div class="grupo-cabeca">
+            <span class="flor" aria-hidden="true">✿</span>
+            <h2 id="titulo-cremes">Cremes faciais e corporais</h2>
+            <span class="contagem">3 produtos</span>
+          </div>
+          <ul class="produtos">
+            <li>
+              <a class="produto" href="https://inatiegroup.com/p/b59702b5-5ba4-46f8-9733-b2d5ffc737b1?ref=8431C5D" target="_blank" rel="noopener">
+                <span class="bolinha" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9h14v10a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V9Z"/><path d="M4 9h16"/><path d="M9 5h6"/></svg></span>
+                <span class="nome">Creme Facial Antiolheiras Pepino+Colágeno Inatiê 50Gr</span>
+                <span class="ir" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg><span>ver</span></span>
+              </a>
+            </li>
+            <li>
+              <a class="produto" href="https://inatiegroup.com/p/f58a7dd5-3070-4c3a-bafb-df0768f9fe5e?ref=8431C5D" target="_blank" rel="noopener">
+                <span class="bolinha" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9h14v10a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V9Z"/><path d="M4 9h16"/><path d="M9 5h6"/></svg></span>
+                <span class="nome">Creme Facial Esfera de Bambu+Colágeno Inatiê 50 Gr</span>
+                <span class="ir" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg><span>ver</span></span>
+              </a>
+            </li>
+            <li>
+              <a class="produto" href="https://inatiegroup.com/p/9419ac54-9b5f-4eac-a35e-8393a20cbe40?ref=8431C5D" target="_blank" rel="noopener">
+                <span class="bolinha" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9h14v10a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V9Z"/><path d="M4 9h16"/><path d="M9 5h6"/></svg></span>
+                <span class="nome">Creme Facial Rosa Mosqueta+Colágeno Inatiê 50 Gr</span>
+                <span class="ir" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg><span>ver</span></span>
+              </a>
+            </li>
+          </ul>
+        </section>
+
+        <!-- Máscaras e cabelo -->
+        <section class="grupo" id="mascaras-cabelo" aria-labelledby="titulo-mascaras">
+          <div class="grupo-cabeca">
+            <span class="flor" aria-hidden="true">✿</span>
+            <h2 id="titulo-mascaras">Máscaras e cabelo</h2>
+            <span class="contagem">4 produtos</span>
+          </div>
+          <ul class="produtos">
+            <li>
+              <a class="produto" href="https://inatiegroup.com/p/1355d45a-5da6-42d3-b38c-ef08a74782ca?ref=8431C5D" target="_blank" rel="noopener">
+                <span class="bolinha" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="10" r="6"/><path d="M9 20c1-2 5-2 6 0"/></svg></span>
+                <span class="nome">Máscara Black Facial Carvão Ativado+Colágeno Inatiê 50 Gr</span>
+                <span class="ir" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg><span>ver</span></span>
+              </a>
+            </li>
+            <li>
+              <a class="produto" href="https://inatiegroup.com/p/6aae00fb-93c8-4f92-a489-d0190e45215e?ref=8431C5D" target="_blank" rel="noopener">
+                <span class="bolinha" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9h14v10a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V9Z"/><path d="M4 9h16"/><path d="M9 5h6"/></svg></span>
+                <span class="nome">Máscara Capilar Inatié Cauter Hair Antifrizz 500ml</span>
+                <span class="ir" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg><span>ver</span></span>
+              </a>
+            </li>
+            <li>
+              <a class="produto" href="https://inatiegroup.com/p/2d653f88-e4d0-4305-a4b4-37c788e065f3?ref=8431C5D" target="_blank" rel="noopener">
+                <span class="bolinha" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3"/><path d="M9 6h6l1 4v9a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2v-9l1-4Z"/><path d="M8 14h8"/></svg></span>
+                <span class="nome">Protetor Térmico Pro- Vitamina B5 Finalizador Inatiê 120ml</span>
+                <span class="ir" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg><span>ver</span></span>
+              </a>
+            </li>
+            <li>
+              <a class="produto" href="https://inatiegroup.com/p/16b56d39-5451-4216-8d2b-df9687a24c8e?ref=8431C5D" target="_blank" rel="noopener">
+                <span class="bolinha" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c2 3.5 5 6.6 5 10a5 5 0 0 1-10 0c0-3.4 3-6.5 5-10Z"/></svg></span>
+                <span class="nome">Sérum Antifrizz Restaurador Inatiê 60 Ml</span>
+                <span class="ir" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg><span>ver</span></span>
+              </a>
+            </li>
+          </ul>
+        </section>
+
+        <!-- Cuidados das mãos, pés e unhas -->
+        <section class="grupo" id="maos-pes-unhas" aria-labelledby="titulo-maos">
+          <div class="grupo-cabeca">
+            <span class="flor" aria-hidden="true">✿</span>
+            <h2 id="titulo-maos">Cuidados das mãos, pés e unhas</h2>
+            <span class="contagem">4 produtos</span>
+          </div>
+          <ul class="produtos">
+            <li>
+              <a class="produto" href="https://inatiegroup.com/p/8778db53-c702-480e-8185-2b65d2c70027?ref=8431C5D" target="_blank" rel="noopener">
+                <span class="bolinha" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9h14v10a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V9Z"/><path d="M4 9h16"/><path d="M9 5h6"/></svg></span>
+                <span class="nome">Amolecedor de Cutículas Copaíba e Andiroba Inatiê 100 Gr</span>
+                <span class="ir" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg><span>ver</span></span>
+              </a>
+            </li>
+            <li>
+              <a class="produto" href="https://inatiegroup.com/p/df17823d-b642-4746-a8a1-692efd32e5a2?ref=8431C5D" target="_blank" rel="noopener">
+                <span class="bolinha" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 11V6a2 2 0 0 1 4 0V5a2 2 0 0 1 4 0v6"/><path d="M7 11a5 5 0 0 0 10 0"/><path d="M9 21c2-1.5 4-1.5 6 0"/></svg></span>
+                <span class="nome">Creme Hidratante Para Mãos Inatiê Embalagem Dosadora 60gr.</span>
+                <span class="ir" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg><span>ver</span></span>
+              </a>
+            </li>
+            <li>
+              <a class="produto" href="https://inatiegroup.com/p/4a1d2cfa-651c-4db4-a4ae-52764b0ba2c6?ref=8431C5D" target="_blank" rel="noopener">
+                <span class="bolinha" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9h14v10a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V9Z"/><path d="M4 9h16"/><path d="M9 5h6"/></svg></span>
+                <span class="nome">Creme para os Pés Gérmem de Trigo e Óleo de Amêndoas Doce Inatiê 50 Gr</span>
+                <span class="ir" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg><span>ver</span></span>
+              </a>
+            </li>
+            <li>
+              <a class="produto" href="https://inatiegroup.com/p/8171d84e-150b-48b6-9f4d-5eb4da91ee1c?ref=8431C5D" target="_blank" rel="noopener">
+                <span class="bolinha" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3"/><path d="M9 6h6l1 4v9a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2v-9l1-4Z"/><path d="M8 14h8"/></svg></span>
+                <span class="nome">Prep Spray Higienizador Unhas com Óleo Melaleuca 120ml</span>
+                <span class="ir" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg><span>ver</span></span>
+              </a>
+            </li>
+          </ul>
+        </section>
+      </main>
+
+      <footer>
+        <span class="flor" aria-hidden="true">✿</span>
+        <p class="nome-loja">Encantamentos de Sofia - Inatiê</p>
+        <p>Fragmentos de Sofia — página de indicações da Sofia, afiliada da Inatiê Group. Cada toque leva você à página oficial da Inatiê para ver o preço e comprar.</p>
+      </footer>
+
+    </div>
+  </body>
+</html>
